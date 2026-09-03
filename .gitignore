@@ -1,0 +1,17 @@
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.backup
+
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/

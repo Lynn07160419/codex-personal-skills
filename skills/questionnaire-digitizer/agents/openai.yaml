@@ -1,0 +1,4 @@
+interface:
+  display_name: "问卷电子化与筛选"
+  short_description: "安全编排纸质问卷的模板、识别、人工复核、质控与导出"
+  default_prompt: "Use $questionnaire-digitizer to digitize paper questionnaires safely and stop at every required approval boundary."
